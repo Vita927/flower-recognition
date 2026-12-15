@@ -12,3 +12,9 @@ shared/dataset_split/
 # Игнорируем системный мусор
 .DS_Store
 Thumbs.db
+
+ml/.venv/
+ml/artifacts/model.pt
+dataset/
+__pycache__/
+shared/jpg/
