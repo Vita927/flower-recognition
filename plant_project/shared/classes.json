@@ -2,15 +2,515 @@
   "version": 1,
   "note": "Порядок классов = порядок выходов модели. id идут подряд с 0. После начала обучения состав и порядок не менять.",
   "classes": [
-    { "id": 0, "label": "Rosa canina",           "name_ru": "Шиповник собачий" },
-    { "id": 1, "label": "Bellis perennis",       "name_ru": "Маргаритка многолетняя" },
-    { "id": 2, "label": "Taraxacum officinale",  "name_ru": "Одуванчик лекарственный" },
-    { "id": 3, "label": "Helianthus annuus",     "name_ru": "Подсолнечник однолетний" },
-    { "id": 4, "label": "Tulipa gesneriana",     "name_ru": "Тюльпан Геснера" },
-    { "id": 5, "label": "Matricaria chamomilla", "name_ru": "Ромашка аптечная" },
-    { "id": 6, "label": "Centaurea cyanus",      "name_ru": "Василёк синий" },
-    { "id": 7, "label": "Lavandula angustifolia","name_ru": "Лаванда узколистная" },
-    { "id": 8, "label": "Convallaria majalis",   "name_ru": "Ландыш майский" },
-    { "id": 9, "label": "Trifolium pratense",    "name_ru": "Клевер луговой" }
+    {
+      "id": 0,
+      "label": "pink primrose",
+      "name_ru": "Розовая примула"
+    },
+    {
+      "id": 1,
+      "label": "hard-leaved pocket orchid",
+      "name_ru": "Орхидея-башмачок"
+    },
+    {
+      "id": 2,
+      "label": "canterbury bells",
+      "name_ru": "Колокольчик средний"
+    },
+    {
+      "id": 3,
+      "label": "sweet pea",
+      "name_ru": "Душистый горошек"
+    },
+    {
+      "id": 4,
+      "label": "english marigold",
+      "name_ru": "Календула"
+    },
+    {
+      "id": 5,
+      "label": "tiger lily",
+      "name_ru": "Лилия тигровая"
+    },
+    {
+      "id": 6,
+      "label": "moon orchid",
+      "name_ru": "Фаленопсис"
+    },
+    {
+      "id": 7,
+      "label": "bird of paradise",
+      "name_ru": "Стрелиция"
+    },
+    {
+      "id": 8,
+      "label": "monkshood",
+      "name_ru": "Борец (аконит)"
+    },
+    {
+      "id": 9,
+      "label": "globe thistle",
+      "name_ru": "Мордовник"
+    },
+    {
+      "id": 10,
+      "label": "snapdragon",
+      "name_ru": "Львиный зев"
+    },
+    {
+      "id": 11,
+      "label": "colt's foot",
+      "name_ru": "Мать-и-мачеха"
+    },
+    {
+      "id": 12,
+      "label": "king protea",
+      "name_ru": "Протея королевская"
+    },
+    {
+      "id": 13,
+      "label": "spear thistle",
+      "name_ru": "Чертополох копьевидный"
+    },
+    {
+      "id": 14,
+      "label": "yellow iris",
+      "name_ru": "Ирис жёлтый"
+    },
+    {
+      "id": 15,
+      "label": "globe-flower",
+      "name_ru": "Купальница"
+    },
+    {
+      "id": 16,
+      "label": "purple coneflower",
+      "name_ru": "Эхинацея пурпурная"
+    },
+    {
+      "id": 17,
+      "label": "peruvian lily",
+      "name_ru": "Альстрёмерия"
+    },
+    {
+      "id": 18,
+      "label": "balloon flower",
+      "name_ru": "Платикодон"
+    },
+    {
+      "id": 19,
+      "label": "giant white arum lily",
+      "name_ru": "Белая калла"
+    },
+    {
+      "id": 20,
+      "label": "fire lily",
+      "name_ru": "Лилия огненная"
+    },
+    {
+      "id": 21,
+      "label": "pincushion flower",
+      "name_ru": "Скабиоза"
+    },
+    {
+      "id": 22,
+      "label": "fritillary",
+      "name_ru": "Рябчик"
+    },
+    {
+      "id": 23,
+      "label": "red ginger",
+      "name_ru": "Красный имбирь"
+    },
+    {
+      "id": 24,
+      "label": "grape hyacinth",
+      "name_ru": "Мускари"
+    },
+    {
+      "id": 25,
+      "label": "corn poppy",
+      "name_ru": "Мак полевой"
+    },
+    {
+      "id": 26,
+      "label": "prince of wales feathers",
+      "name_ru": "Целозия"
+    },
+    {
+      "id": 27,
+      "label": "stemless gentian",
+      "name_ru": "Горечавка бесстебельная"
+    },
+    {
+      "id": 28,
+      "label": "artichoke",
+      "name_ru": "Артишок"
+    },
+    {
+      "id": 29,
+      "label": "sweet william",
+      "name_ru": "Гвоздика бородатая"
+    },
+    {
+      "id": 30,
+      "label": "carnation",
+      "name_ru": "Гвоздика садовая"
+    },
+    {
+      "id": 31,
+      "label": "garden phlox",
+      "name_ru": "Флокс метельчатый"
+    },
+    {
+      "id": 32,
+      "label": "love in the mist",
+      "name_ru": "Нигелла"
+    },
+    {
+      "id": 33,
+      "label": "mexican aster",
+      "name_ru": "Космея"
+    },
+    {
+      "id": 34,
+      "label": "alpine sea holly",
+      "name_ru": "Синеголовник альпийский"
+    },
+    {
+      "id": 35,
+      "label": "ruby-lipped cattleya",
+      "name_ru": "Каттлея"
+    },
+    {
+      "id": 36,
+      "label": "cape flower",
+      "name_ru": "Капский цветок"
+    },
+    {
+      "id": 37,
+      "label": "great masterwort",
+      "name_ru": "Астранция крупная"
+    },
+    {
+      "id": 38,
+      "label": "siam tulip",
+      "name_ru": "Куркума (сиамский тюльпан)"
+    },
+    {
+      "id": 39,
+      "label": "lenten rose",
+      "name_ru": "Морозник"
+    },
+    {
+      "id": 40,
+      "label": "barbeton daisy",
+      "name_ru": "Гербера"
+    },
+    {
+      "id": 41,
+      "label": "daffodil",
+      "name_ru": "Нарцисс"
+    },
+    {
+      "id": 42,
+      "label": "sword lily",
+      "name_ru": "Гладиолус"
+    },
+    {
+      "id": 43,
+      "label": "poinsettia",
+      "name_ru": "Пуансеттия"
+    },
+    {
+      "id": 44,
+      "label": "bolero deep blue",
+      "name_ru": "Эустома (лизиантус)"
+    },
+    {
+      "id": 45,
+      "label": "wallflower",
+      "name_ru": "Желтофиоль"
+    },
+    {
+      "id": 46,
+      "label": "marigold",
+      "name_ru": "Бархатцы"
+    },
+    {
+      "id": 47,
+      "label": "buttercup",
+      "name_ru": "Лютик"
+    },
+    {
+      "id": 48,
+      "label": "oxeye daisy",
+      "name_ru": "Нивяник"
+    },
+    {
+      "id": 49,
+      "label": "common dandelion",
+      "name_ru": "Одуванчик"
+    },
+    {
+      "id": 50,
+      "label": "petunia",
+      "name_ru": "Петуния"
+    },
+    {
+      "id": 51,
+      "label": "wild pansy",
+      "name_ru": "Анютины глазки"
+    },
+    {
+      "id": 52,
+      "label": "primula",
+      "name_ru": "Примула"
+    },
+    {
+      "id": 53,
+      "label": "sunflower",
+      "name_ru": "Подсолнух"
+    },
+    {
+      "id": 54,
+      "label": "pelargonium",
+      "name_ru": "Пеларгония"
+    },
+    {
+      "id": 55,
+      "label": "bishop of llandaff",
+      "name_ru": "Георгин «Епископ Лландафский»"
+    },
+    {
+      "id": 56,
+      "label": "gaura",
+      "name_ru": "Гаура"
+    },
+    {
+      "id": 57,
+      "label": "geranium",
+      "name_ru": "Герань"
+    },
+    {
+      "id": 58,
+      "label": "orange dahlia",
+      "name_ru": "Георгин оранжевый"
+    },
+    {
+      "id": 59,
+      "label": "pink-yellow dahlia",
+      "name_ru": "Георгин розово-жёлтый"
+    },
+    {
+      "id": 60,
+      "label": "cautleya spicata",
+      "name_ru": "Каутлея колосовая"
+    },
+    {
+      "id": 61,
+      "label": "japanese anemone",
+      "name_ru": "Анемона японская"
+    },
+    {
+      "id": 62,
+      "label": "black-eyed susan",
+      "name_ru": "Рудбекия"
+    },
+    {
+      "id": 63,
+      "label": "silverbush",
+      "name_ru": "Вьюнок серебристый"
+    },
+    {
+      "id": 64,
+      "label": "californian poppy",
+      "name_ru": "Эшшольция калифорнийская"
+    },
+    {
+      "id": 65,
+      "label": "osteospermum",
+      "name_ru": "Остеоспермум"
+    },
+    {
+      "id": 66,
+      "label": "spring crocus",
+      "name_ru": "Крокус весенний"
+    },
+    {
+      "id": 67,
+      "label": "bearded iris",
+      "name_ru": "Ирис бородатый"
+    },
+    {
+      "id": 68,
+      "label": "windflower",
+      "name_ru": "Ветреница"
+    },
+    {
+      "id": 69,
+      "label": "tree poppy",
+      "name_ru": "Ромнея (древовидный мак)"
+    },
+    {
+      "id": 70,
+      "label": "gazania",
+      "name_ru": "Гацания"
+    },
+    {
+      "id": 71,
+      "label": "azalea",
+      "name_ru": "Азалия"
+    },
+    {
+      "id": 72,
+      "label": "water lily",
+      "name_ru": "Кувшинка"
+    },
+    {
+      "id": 73,
+      "label": "rose",
+      "name_ru": "Роза"
+    },
+    {
+      "id": 74,
+      "label": "thorn apple",
+      "name_ru": "Дурман"
+    },
+    {
+      "id": 75,
+      "label": "morning glory",
+      "name_ru": "Ипомея"
+    },
+    {
+      "id": 76,
+      "label": "passion flower",
+      "name_ru": "Страстоцвет"
+    },
+    {
+      "id": 77,
+      "label": "lotus",
+      "name_ru": "Лотос"
+    },
+    {
+      "id": 78,
+      "label": "toad lily",
+      "name_ru": "Трициртис"
+    },
+    {
+      "id": 79,
+      "label": "anthurium",
+      "name_ru": "Антуриум"
+    },
+    {
+      "id": 80,
+      "label": "frangipani",
+      "name_ru": "Плюмерия"
+    },
+    {
+      "id": 81,
+      "label": "clematis",
+      "name_ru": "Клематис"
+    },
+    {
+      "id": 82,
+      "label": "hibiscus",
+      "name_ru": "Гибискус"
+    },
+    {
+      "id": 83,
+      "label": "columbine",
+      "name_ru": "Аквилегия"
+    },
+    {
+      "id": 84,
+      "label": "desert-rose",
+      "name_ru": "Адениум"
+    },
+    {
+      "id": 85,
+      "label": "tree mallow",
+      "name_ru": "Лаватера"
+    },
+    {
+      "id": 86,
+      "label": "magnolia",
+      "name_ru": "Магнолия"
+    },
+    {
+      "id": 87,
+      "label": "cyclamen",
+      "name_ru": "Цикламен"
+    },
+    {
+      "id": 88,
+      "label": "watercress",
+      "name_ru": "Жеруха (кресс-салат)"
+    },
+    {
+      "id": 89,
+      "label": "canna lily",
+      "name_ru": "Канна"
+    },
+    {
+      "id": 90,
+      "label": "hippeastrum",
+      "name_ru": "Гиппеаструм"
+    },
+    {
+      "id": 91,
+      "label": "bee balm",
+      "name_ru": "Монарда"
+    },
+    {
+      "id": 92,
+      "label": "ball moss",
+      "name_ru": "Тилландсия"
+    },
+    {
+      "id": 93,
+      "label": "foxglove",
+      "name_ru": "Наперстянка"
+    },
+    {
+      "id": 94,
+      "label": "bougainvillea",
+      "name_ru": "Бугенвиллея"
+    },
+    {
+      "id": 95,
+      "label": "camellia",
+      "name_ru": "Камелия"
+    },
+    {
+      "id": 96,
+      "label": "mallow",
+      "name_ru": "Мальва"
+    },
+    {
+      "id": 97,
+      "label": "mexican petunia",
+      "name_ru": "Руэллия"
+    },
+    {
+      "id": 98,
+      "label": "bromelia",
+      "name_ru": "Бромелия"
+    },
+    {
+      "id": 99,
+      "label": "blanket flower",
+      "name_ru": "Гайлардия"
+    },
+    {
+      "id": 100,
+      "label": "trumpet creeper",
+      "name_ru": "Кампсис"
+    },
+    {
+      "id": 101,
+      "label": "blackberry lily",
+      "name_ru": "Белламканда"
+    }
   ]
 }
